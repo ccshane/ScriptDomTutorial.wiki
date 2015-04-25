@@ -1,5 +1,5 @@
 Welcome to the ScriptDomTutorial wiki!
-I am writing a series on my <a href="crismorris.wordpress.com">Wordpress blog</a> about my exploration of the ScriptDom library from Microsoft.  This library can be used to manage a lot of SQL Server.  The part I am concerned with is in parsing SQL statements. This is my currently planned road map:
+I am writing a series on my <a href="http://crismorris.wordpress.com">Wordpress blog</a> about my exploration of the ScriptDom library from Microsoft.  This library can be used to manage a lot of SQL Server.  The part I am concerned with is in parsing SQL statements. This is my currently planned road map:
 
 1 This introduction (complete)
 2 Installation of ScriptDom into a project (complete)
